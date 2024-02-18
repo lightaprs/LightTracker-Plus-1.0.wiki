@@ -1,4 +1,5 @@
 **Q. If I purchase LightTracker Plus, should I purchase also an antenna?**
+
 LightTracker Plus is shipped with a 433 MHz rubber duck antenna so you can start to use the module immediately. But it's a low cost and low gain (2 dBi) antenna. Do not expect too much :)
 
 **"Q. LightTracker Plus support 0.96 inch OLED screens?"**
