@@ -1,22 +1,22 @@
-**Q. If I purchase LightTracker Plus, should I purchase also an antenna?**
+**Q. If I purchase LightTracker Plus, should I also purchase an antenna?**
 
-LightTracker Plus is shipped with a 433 MHz rubber duck antenna so you can start to use the module immediately. But it's a low cost and low gain (2 dBi) antenna. Do not expect too much :)
+A. LightTracker Plus is shipped with a 433 MHz rubber duck antenna, allowing you to begin using the module immediately. However, please note that this antenna is low-cost and low-gain (2 dBi). Manage your expectations accordingly.
 
-**"Q. LightTracker Plus support 0.96 inch OLED screens?"**
+**Q. Does LightTracker Plus support 0.96 inch OLED screens?**
 
-Yes it does. But you must buy an OLED screen (with VCC,GND,SCL,SDA pinout order) separately. 
+A. Yes, it does. However, you will need to purchase an OLED screen separately, ensuring it has the correct pinout order (VCC, GND, SCL, SDA). 
 
 ![lightracker_plus_oled_screen](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/8bd49cb4-cf1d-4eb9-9528-968d8f1d4236)
 
-**"Q. What about batteries and the case?"**
+**Q. What about batteries and the case?**
 
-There is an onboard 18650 Battery Holder but you must buy an 18650 battery and the Type-C power cable separately. Also you have to 3D print the model (stl) files if you need a case. You can find the model files in the repo under the "stl-files" folder.
+A. LightTracker Plus includes an onboard 18650 Battery Holder. However, you will need to purchase an 18650 battery and a Type-C power cable separately. Additionally, if you require a case, you will need to 3D print the model (STL) files. These files can be found in the repository under the "stl-files" folder.
 
 ![lightracker_plus_with_case_screen](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/f5b10588-dd59-409d-bf75-46602d46c96a)
 
-**"Q. Do I need a charger for 18650 battery too?"**
+**Q. Do I need a charger for the 18650 battery too?**
 
-No you don't. LightTracker Plus also got a charging circuit. It charges the battery in the holder.
+A. No, you don't. LightTracker Plus comes with a built-in charging circuit. This circuit charges the battery directly in the holder. All you need is a Type-C power cable and 5V power adapter.
 
 **Q. Can you share dimensioning for the mounting holes?**
 
