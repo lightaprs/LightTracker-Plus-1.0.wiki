@@ -25,3 +25,7 @@ Front:
 
 Back:
 ![lighttracker_plus_dimensions_back](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/62fdcba2-6b4e-40eb-bcc1-cfdc08ac9151)
+
+**Q. I need LightTracker Plus for LoRa APRS, should I install any firmware?**
+
+A. No, you shouldn't. The LightTracker Plus is shipped preloaded with LoRaAPRS software. All you need to do is configure it using the web interface. Check out [LightLoRaAPRS](https://github.com/lightaprs/LightLoRaAPRS) repo for more information.
