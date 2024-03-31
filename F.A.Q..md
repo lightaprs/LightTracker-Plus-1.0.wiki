@@ -1,3 +1,13 @@
+**Q. Does the 1 Watt LoRa module really make a difference? Do I need such a powerful radio module? **
+
+A.  We believe it does. One of our users tested LightTracker Plus on a ship (tanker), and we saw amazing results (600 km) like the following:
+
+![image](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/3343ed6a-3889-4749-b46c-92f86f8bfe87)
+![image](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/f862731d-ec07-49a2-a2a7-005dc43e645d)
+![image](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/48721be2-2d4b-488c-a22f-84eee2b3ad4f)
+
+
+
 **Q. If I purchase LightTracker Plus, should I also purchase an antenna?**
 
 A. LightTracker Plus is shipped with a 433 MHz rubber duck antenna, allowing you to begin using the module immediately. However, please note that this antenna is low-cost and low-gain (2 dBi). Manage your expectations accordingly.
