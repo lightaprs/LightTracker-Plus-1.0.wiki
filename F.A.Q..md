@@ -1,4 +1,4 @@
-**Q. Does the 1 Watt LoRa module really make a difference? Do I need such a powerful radio module? **
+**Q. Does the 1 Watt LoRa module really make a difference? Do I need such a powerful radio module?**
 
 A.  We believe it does. One of our users tested LightTracker Plus on a ship (tanker), and we saw amazing results (600 km) like the following:
 
