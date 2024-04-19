@@ -18,7 +18,7 @@ A. Yes, it does. However, you will need to purchase an OLED screen separately, e
 
 **Q. What about batteries and the case?**
 
-A. LightTracker Plus includes an onboard 18650 Battery Holder. However, you will need to purchase an 18650 battery and a Type-C power cable separately. Additionally, if you require a case, you will need to 3D print the model (STL) files. These files can be found in the repository under the "stl-files" folder.
+A. LightTracker Plus includes an onboard 18650 Battery Holder. However, you will need to purchase an 18650 battery and a Type-C power cable separately. Additionally, if you require a case, you will need to 3D print the model (STL) files. These files can be found in the repository under the "[stl-files](https://github.com/lightaprs/LightTracker-Plus-1.0/tree/main/stl-files)" folder.
 
 ![lightracker_plus_with_case_screen](https://github.com/lightaprs/LightTracker-Plus-1.0/assets/48382675/f5b10588-dd59-409d-bf75-46602d46c96a)
 
